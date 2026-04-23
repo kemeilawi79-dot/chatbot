@@ -1,0 +1,17 @@
+Keywords,Utterance,Response
+"hello, hi, greet","hello, hi, hey, greetings",Hello! I am your health assistant. How can I help you today?
+"head, pain, ache","i have a headache, my head hurts","Rest in a dark room and stay hydrated. If it persists, consult a doctor."
+"flu, cold, sick","how to prevent flu, avoid getting sick","Wash your hands frequently, eat vitamins, and get plenty of sleep."
+"diet, food, eat",what is a healthy diet,"A balanced diet includes fruits, vegetables, lean proteins, and whole grains."
+"sleep, tired, rest","i am always tired, i can't sleep",Aim for 7-9 hours of sleep. Try to limit screen time 1 hour before bed.
+"fever, hot, temperature","i have a fever, my body feels hot","Drink plenty of fluids and rest. Use a cool compress. If temperature is very high, see a doctor."
+"stress, anxiety, worry",i feel stressed and anxious,"Try deep breathing exercises or a short walk. If you feel overwhelmed, talk to a professional."
+"exercise, gym, workout",how often should i exercise,"Most experts recommend at least 150 minutes of moderate aerobic activity per week."
+"anxious,anxiety","i feel frequently anxious",Most experts recommend that you should rest on a quiet place."
+"bored","i feel frequently bored",Most experts recommend that you should take a walk.
+"nairobi hospital","where is nairobi hospital","nairobi hospital is located in westlands"
+"morning","good morning","hello how was your night"
+"after noon","good afternoon","hi how is your day going?"
+"back pain"," i fell frequent back pain","try changing your sleeping posture next time"
+"headrush"," i keep having frequent headrush","avoid staying late at night"
+"skin rush","i have skin rushes","try usng a different body lotion next time if the syndrome persist visit the doctor"
